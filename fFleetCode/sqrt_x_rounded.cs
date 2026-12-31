@@ -17,10 +17,6 @@ namespace fFleetCode.sqrt_x_rounded
 
             for (int i = 0; i <= x; i++)
             {
-                //if(i == 46340)
-                //{
-                //    Debugger.Break();
-                //}
                 if (i * i == x)
                     return i;
 
